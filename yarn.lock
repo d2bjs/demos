@@ -7,8 +7,9 @@ balanced-match@^1.0.0:
   resolved "https://registry.yarnpkg.com/balanced-match/-/balanced-match-1.0.0.tgz#89b4d199ab2bee49de164ea02b89ce462d71b767"
 
 brace-expansion@^1.1.7:
-  version "1.1.11"
-  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-1.1.11.tgz#3c7fcbf529d87226f3d2f52b966ff5271eb441dd"
+  version "1.1.16"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-1.1.16.tgz#723d3a30c0558c225abc9fc479a73e14e26c3c2f"
+  integrity sha512-IDw48K2/2kRkg9LdJxurvq3lV3aBgq0REY89duEqFRthjlPdXHKMj7EnQOXVckxzgisinf3nHfrcE2FufFLXMw==
   dependencies:
     balanced-match "^1.0.0"
     concat-map "0.0.1"
@@ -21,10 +22,10 @@ concat-map@0.0.1:
   version "0.0.1"
   resolved "https://registry.yarnpkg.com/concat-map/-/concat-map-0.0.1.tgz#d8a96bd77fd68df7793a73036a3ba0d5405d477b"
 
-d2b@1.0.0-beta.1:
-  version "1.0.0-beta.1"
-  resolved "https://registry.yarnpkg.com/d2b/-/d2b-1.0.0-beta.1.tgz#d49461daf6f8ca26efdfd25745168783ca0a8459"
-  integrity sha512-OGf+tKalzpZZebRICPxzg2OCIPwMrp4NWvCdtQVCi3h/i3eu8rI9IRKhculSi3j224UfQdgNHI+XavXi2nzf4g==
+d2b@1.0.9:
+  version "1.0.9"
+  resolved "https://registry.yarnpkg.com/d2b/-/d2b-1.0.9.tgz#e310414ee03dd03d16a6d919feca8ad3f8604cff"
+  integrity sha512-bHxuCpy6JpXVB97VvWvcSJ2W7oPShalwubfaNp+GGwI1L6CPtHjIgHzXYNlx4D91mEozi8c2uPm77NLVRoYFlA==
   dependencies:
     d3-array "^2.0.3"
     d3-axis "^1.0.12"
@@ -354,11 +355,6 @@ minimatch@3.0.4:
   resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-3.0.4.tgz#5166e286457f03306064be5497e8dbb0c3d32083"
   dependencies:
     brace-expansion "^1.1.7"
-
-propagate@^2.0.1:
-  version "2.0.1"
-  resolved "https://registry.yarnpkg.com/propagate/-/propagate-2.0.1.tgz#40cdedab18085c792334e64f0ac17256d38f9a45"
-  integrity sha512-vGrhOavPSTz4QVNuBNdcNXePNdNMaO1xj9yBeH1ScQPjk/rhg9sSlCXPhMkFuaNNW/syTvYqsnbIJxMBfRbbag==
 
 recursive-readdir@^2.2.2:
   version "2.2.2"
